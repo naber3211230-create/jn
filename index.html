@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+html_v3 = """<!DOCTYPE html>
 <html lang="tr">
 <head>
     <meta charset="UTF-8">
@@ -1588,3 +1588,9 @@ frameLoop();
 </script>
 </body>
 </html>
+"""
+
+with open("index.html", "w", encoding="utf-8") as f:
+    f.write(html_v3)
+
+print("Updated index.html created.")
